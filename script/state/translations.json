@@ -13785,5 +13785,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-11-27T16:14:51.360Z"
+  },
+  "24060": {
+    "fr_slug": "minimax-h3-image",
+    "en_id": 24089,
+    "en_slug": "",
+    "source_hash": "5cbd44575bb412a943b58ac62e6cb44748714d64469dcfc30d8e17e267adaa3d",
+    "modified_gmt": "2026-11-27T22:59:04",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-11-29T15:10:00.227Z"
   }
 }
