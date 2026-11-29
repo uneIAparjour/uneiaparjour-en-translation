@@ -548,5 +548,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-11-22T15:08:59.259Z"
+  },
+  "24087": {
+    "fr_slug": "qui-paie-laddition-et-qui-decide",
+    "en_id": 24091,
+    "en_slug": "",
+    "source_hash": "90d54e539439a65a06f21105c9627042452dfc988ff6de9b8c6558b15f460863",
+    "modified_gmt": "2026-11-29T10:24:15",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-11-29T16:05:34.553Z"
   }
 }
