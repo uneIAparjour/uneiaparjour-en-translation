@@ -13795,5 +13795,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-11-29T15:10:00.227Z"
+  },
+  "24096": {
+    "fr_slug": "24096-2",
+    "en_id": 24104,
+    "en_slug": "",
+    "source_hash": "b2efb00e8417be3c01a579ec4a35029c9d11cd1bc42e2096153b95af114f8187",
+    "modified_gmt": "2026-11-29T23:05:15",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-11-30T18:29:47.594Z"
   }
 }
