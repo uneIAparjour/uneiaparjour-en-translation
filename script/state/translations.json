@@ -13799,11 +13799,21 @@
   "24096": {
     "fr_slug": "24096-2",
     "en_id": 24104,
-    "en_slug": "",
-    "source_hash": "b2efb00e8417be3c01a579ec4a35029c9d11cd1bc42e2096153b95af114f8187",
-    "modified_gmt": "2026-11-29T23:05:15",
+    "en_slug": "24104-2",
+    "source_hash": "1c3984196959b9453fbe76a75cff144480b3078b86038c161dfd338708b71128",
+    "modified_gmt": "2026-12-01T22:52:52",
     "status": "translated",
     "last_error": null,
-    "updated_at": "2026-11-30T18:29:47.594Z"
+    "updated_at": "2026-12-02T01:22:06.051Z"
+  },
+  "24106": {
+    "fr_slug": "amazon-quick",
+    "en_id": 24155,
+    "en_slug": "",
+    "source_hash": "8d1509a53bd3525a5cdc375e30c674b7e6acd037099a646d51517c3f689bb31c",
+    "modified_gmt": "2026-11-30T22:56:31",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-02T01:21:54.174Z"
   }
 }
