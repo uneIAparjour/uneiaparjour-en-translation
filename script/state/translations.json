@@ -13835,5 +13835,25 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-04T14:23:23.085Z"
+  },
+  "24178": {
+    "fr_slug": "llm-sonify",
+    "en_id": 24207,
+    "en_slug": "",
+    "source_hash": "9cdc36a46f00caa6a1278a98185dfa51105e1fc53809e22808532405e7a5ac80",
+    "modified_gmt": "2026-12-04T21:19:07",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-05T15:16:11.086Z"
+  },
+  "24191": {
+    "fr_slug": "offlaneai",
+    "en_id": 24205,
+    "en_slug": "",
+    "source_hash": "5a11556dc4162929be3dc4fc4a9087dcd829b29692d7cf1d15b4670e40a8e26a",
+    "modified_gmt": "2026-12-04T22:34:42",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-05T15:15:58.701Z"
   }
 }
