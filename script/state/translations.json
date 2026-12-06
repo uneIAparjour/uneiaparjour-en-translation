@@ -13855,5 +13855,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-05T15:15:58.701Z"
+  },
+  "24209": {
+    "fr_slug": "doc-maker",
+    "en_id": 24231,
+    "en_slug": "",
+    "source_hash": "34cf508d32ac9953a6f646ac58b59c035c26abae78265fe8a8eacc557979b67a",
+    "modified_gmt": "2026-12-05T22:31:39",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-06T15:18:47.579Z"
   }
 }
