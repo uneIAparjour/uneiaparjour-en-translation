@@ -13865,5 +13865,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-06T15:18:47.579Z"
+  },
+  "24236": {
+    "fr_slug": "llm-os",
+    "en_id": 24250,
+    "en_slug": "",
+    "source_hash": "5e1623ea71812ca087251e0abc5e67788bdaa278ba104c9c2bfafef0f2d1c9b0",
+    "modified_gmt": "2026-12-07T00:03:26",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-07T18:35:15.046Z"
   }
 }
