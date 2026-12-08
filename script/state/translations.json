@@ -13875,5 +13875,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-07T18:35:15.046Z"
+  },
+  "24253": {
+    "fr_slug": "ibou",
+    "en_id": 24272,
+    "en_slug": "",
+    "source_hash": "aa270e4fa61c6f425b3b6f24824b8862f33aa608044c9b6e2c94d1f9fb979a9f",
+    "modified_gmt": "2026-12-07T22:05:44",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-08T17:43:52.882Z"
   }
 }
