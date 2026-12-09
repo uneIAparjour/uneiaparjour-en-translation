@@ -13885,5 +13885,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-08T17:43:52.882Z"
+  },
+  "24275": {
+    "fr_slug": "muse",
+    "en_id": 24316,
+    "en_slug": "",
+    "source_hash": "d92749c00789b3ccd3fea72da41be0379b011c1cbab28d4a3d2352f7989c30c2",
+    "modified_gmt": "2026-12-08T22:30:25",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-09T20:01:56.261Z"
   }
 }
