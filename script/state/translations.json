@@ -13895,5 +13895,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-09T20:01:56.261Z"
+  },
+  "24318": {
+    "fr_slug": "ideogram-4-6",
+    "en_id": 24327,
+    "en_slug": "",
+    "source_hash": "d724958af166e9dcf2f17ab28dded788278d12bc3e190679cc845fa65e109e4c",
+    "modified_gmt": "2026-12-09T23:28:36",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-10T21:59:59.150Z"
   }
 }
