@@ -9206,7 +9206,7 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-08-30T12:00:51.633Z",
-    "modified_gmt": "2025-09-18T20:46:45"
+    "modified_gmt": "2026-12-10T22:37:57"
   },
   "12205": {
     "fr_slug": "memories",
@@ -10096,7 +10096,7 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-08-30T11:43:15.548Z",
-    "modified_gmt": "2025-11-22T21:50:49"
+    "modified_gmt": "2026-12-10T22:37:31"
   },
   "13652": {
     "fr_slug": "kutri",
@@ -11076,7 +11076,7 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-08-30T11:24:02.797Z",
-    "modified_gmt": "2026-02-26T22:24:31"
+    "modified_gmt": "2026-12-10T22:38:18"
   },
   "15512": {
     "fr_slug": "rosebud",
@@ -13905,5 +13905,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-10T21:59:59.150Z"
+  },
+  "24329": {
+    "fr_slug": "nano-banana-3",
+    "en_id": 24345,
+    "en_slug": "",
+    "source_hash": "b5e0edb1c11f94adce009fc7c1ad07b981266adf8ff8e2b79b6b555c9a97ed2f",
+    "modified_gmt": "2026-12-10T22:46:53",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-11T22:56:01.151Z"
   }
 }
