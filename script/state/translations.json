@@ -13915,5 +13915,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-11T22:56:01.151Z"
+  },
+  "24347": {
+    "fr_slug": "bandes-dessinees-de-gemini-notebook",
+    "en_id": 24369,
+    "en_slug": "",
+    "source_hash": "66dfd4ead2597938953c3abab688eb9529c066a3f59c23f4a1e458bcfce34bf9",
+    "modified_gmt": "2026-12-11T23:38:54",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-12T21:39:10.692Z"
   }
 }
