@@ -13925,5 +13925,25 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-12T21:39:10.692Z"
+  },
+  "24371": {
+    "fr_slug": "google-search-live",
+    "en_id": 24399,
+    "en_slug": "",
+    "source_hash": "13d13f095b0231fd14a7fcc397ad8bf5d4dd83a7b4a29dda7cca8e5f74a8f718",
+    "modified_gmt": "2026-12-13T23:44:11",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-15T00:42:28.328Z"
+  },
+  "24378": {
+    "fr_slug": "phonon",
+    "en_id": 24396,
+    "en_slug": "",
+    "source_hash": "46aca315d404c4a28500a3cfa0e11f54dcadfe2ca15694118136d72469de7c40",
+    "modified_gmt": "2026-12-14T00:18:34",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-15T00:42:18.091Z"
   }
 }
