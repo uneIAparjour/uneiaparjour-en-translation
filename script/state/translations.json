@@ -13945,5 +13945,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-15T00:42:18.091Z"
+  },
+  "24402": {
+    "fr_slug": "ptero",
+    "en_id": 24425,
+    "en_slug": "",
+    "source_hash": "7b0717a440776365f7ce6544923080eac87498143d9a86a14de2264f28e489c0",
+    "modified_gmt": "2026-12-15T07:32:39",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-16T01:56:54.300Z"
   }
 }
