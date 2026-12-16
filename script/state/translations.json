@@ -13955,5 +13955,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-16T01:56:54.300Z"
+  },
+  "24416": {
+    "fr_slug": "earshot",
+    "en_id": 24427,
+    "en_slug": "",
+    "source_hash": "fb787d488c34fe3583240dc0ab6932f0d0571672dd713b515ac5c52e1bf379ba",
+    "modified_gmt": "2026-12-15T23:09:55",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-16T16:45:08.984Z"
   }
 }
