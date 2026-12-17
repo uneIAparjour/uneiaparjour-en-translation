@@ -13965,5 +13965,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-16T16:45:08.984Z"
+  },
+  "24431": {
+    "fr_slug": "lyria-4",
+    "en_id": 24474,
+    "en_slug": "",
+    "source_hash": "f7b1b4373ca325219f8b5961327340d56f8c9ceb21f65fff75c54a2030077617",
+    "modified_gmt": "2026-12-16T22:30:57",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-17T12:28:03.388Z"
   }
 }
