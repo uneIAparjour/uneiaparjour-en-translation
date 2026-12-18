@@ -13975,5 +13975,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-17T12:28:03.388Z"
+  },
+  "24477": {
+    "fr_slug": "openpixels",
+    "en_id": 24496,
+    "en_slug": "",
+    "source_hash": "48c7cc7474979129fcc5a4d4a579c9bbeeec8752d9acdeadf3bb82774d8a9012",
+    "modified_gmt": "2026-12-17T23:13:23",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-18T12:03:06.710Z"
   }
 }
