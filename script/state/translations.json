@@ -13985,5 +13985,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-18T12:03:06.710Z"
+  },
+  "24498": {
+    "fr_slug": "snap-de-brila-ai",
+    "en_id": 24508,
+    "en_slug": "",
+    "source_hash": "79a8818a96436fcc73b93d23b8e258f45d4d3ff7781305aa44d748272a7cabd1",
+    "modified_gmt": "2026-12-19T00:42:46",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-19T11:33:12.723Z"
   }
 }
