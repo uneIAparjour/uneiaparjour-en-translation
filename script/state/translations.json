@@ -13995,5 +13995,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-19T11:33:12.723Z"
+  },
+  "24512": {
+    "fr_slug": "suzu-transcribe",
+    "en_id": 24534,
+    "en_slug": "",
+    "source_hash": "a0aa39af8d1c1cad01cb6dfbd29135d600c639587b7baccd47c7acdadde2a78f",
+    "modified_gmt": "2026-12-19T15:29:21",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-20T11:42:17.437Z"
   }
 }
