@@ -568,5 +568,25 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-06T16:13:30.333Z"
+  },
+  "24393": {
+    "fr_slug": "subir-lautomatisation",
+    "en_id": 24539,
+    "en_slug": "",
+    "source_hash": "c42f70cba9d70e5691eb69be01adc9159796394f65118034051068b90b6c261e",
+    "modified_gmt": "2026-12-14T00:21:38",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-20T13:07:22.151Z"
+  },
+  "24510": {
+    "fr_slug": "qui-retient-quoi",
+    "en_id": 24537,
+    "en_slug": "",
+    "source_hash": "806334b41a5974b433c7d8e8afe66cf42b1a57a90fde211bfd3bf29afdfbadc7",
+    "modified_gmt": "2026-12-19T14:58:18",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-20T13:07:09.075Z"
   }
 }
