@@ -14005,5 +14005,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-20T11:42:17.437Z"
+  },
+  "24523": {
+    "fr_slug": "grog3d",
+    "en_id": 24542,
+    "en_slug": "",
+    "source_hash": "ed7415965d1e54e65bb8b2b43a35023582d014236987bb80146aa7a6f6436a15",
+    "modified_gmt": "2026-12-19T16:30:13",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-21T14:23:13.681Z"
   }
 }
