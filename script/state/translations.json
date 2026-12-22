@@ -14015,5 +14015,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-21T14:23:13.681Z"
+  },
+  "24544": {
+    "fr_slug": "ulpaso",
+    "en_id": 24568,
+    "en_slug": "",
+    "source_hash": "ee74664c32f0ef07138ff2f2accbae4a1ff01146f257a97400dc4dd313c1fe7b",
+    "modified_gmt": "2026-12-21T22:14:41",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-22T13:34:10.496Z"
   }
 }
