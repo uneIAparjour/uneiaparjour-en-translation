@@ -14025,5 +14025,25 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-22T13:34:10.496Z"
+  },
+  "24571": {
+    "fr_slug": "mr-note",
+    "en_id": 24605,
+    "en_slug": "",
+    "source_hash": "339a3ff2e3309af0a1cf928674722b42faca14ba203183dfcd49b6f20570aa2e",
+    "modified_gmt": "2026-12-23T23:01:14",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-24T13:19:55.320Z"
+  },
+  "24591": {
+    "fr_slug": "hitet",
+    "en_id": 24603,
+    "en_slug": "",
+    "source_hash": "ddba1d51c4c977fa1ce31f38a820770574d57153225d93e19c1fa1832b054818",
+    "modified_gmt": "2026-12-23T23:05:50",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-24T13:19:42.317Z"
   }
 }
