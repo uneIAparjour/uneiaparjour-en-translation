@@ -14045,5 +14045,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-24T13:19:42.317Z"
+  },
+  "24638": {
+    "fr_slug": "aureum",
+    "en_id": 24660,
+    "en_slug": "",
+    "source_hash": "27db5f381fd2ec7c4c4b88420d70278e5d04702ebd4e20369bce351b5693680b",
+    "modified_gmt": "2026-12-25T00:29:00",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-25T13:08:41.263Z"
   }
 }
