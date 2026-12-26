@@ -14046,6 +14046,16 @@
     "last_error": null,
     "updated_at": "2026-12-24T13:19:42.317Z"
   },
+  "24614": {
+    "fr_slug": "vibepilot",
+    "en_id": 24662,
+    "en_slug": "",
+    "source_hash": "5bef6166e8a29e1164d1d58d8fb830c2a2e4084cdc7ab949cafffa2fcf909b61",
+    "modified_gmt": "2026-12-24T23:10:46",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-26T12:31:02.559Z"
+  },
   "24638": {
     "fr_slug": "aureum",
     "en_id": 24660,
