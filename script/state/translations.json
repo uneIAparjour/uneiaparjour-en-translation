@@ -14056,6 +14056,16 @@
     "last_error": null,
     "updated_at": "2026-12-26T12:31:02.559Z"
   },
+  "24626": {
+    "fr_slug": "iris-360",
+    "en_id": 24664,
+    "en_slug": "",
+    "source_hash": "edcd53c5a1931fa4f1d85c1d32905e6b79713e0253fec900732df86a8f24713a",
+    "modified_gmt": "2026-12-24T23:32:24",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-27T12:44:16.742Z"
+  },
   "24638": {
     "fr_slug": "aureum",
     "en_id": 24660,
