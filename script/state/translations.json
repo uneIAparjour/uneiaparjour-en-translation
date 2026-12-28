@@ -14046,6 +14046,16 @@
     "last_error": null,
     "updated_at": "2026-12-24T13:19:42.317Z"
   },
+  "24607": {
+    "fr_slug": "the-wisdom-table",
+    "en_id": 24667,
+    "en_slug": "",
+    "source_hash": "a13465214f6d35de4dc9a085cd4e04162d779b96fd2429f7777753e39b55ce7a",
+    "modified_gmt": "2026-12-24T23:58:59",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-28T15:41:34.123Z"
+  },
   "24614": {
     "fr_slug": "vibepilot",
     "en_id": 24662,
