@@ -14095,5 +14095,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-29T14:37:49.301Z"
+  },
+  "24681": {
+    "fr_slug": "examo",
+    "en_id": 24694,
+    "en_slug": "",
+    "source_hash": "e953de2d2f74cf641c057a12f07b8df88237931299515ac605dd4e7e329ff882",
+    "modified_gmt": "2026-12-29T23:46:03",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-30T13:44:05.262Z"
   }
 }
