@@ -1132,12 +1132,12 @@
   "232": {
     "fr_slug": "dreamlike",
     "en_id": 21963,
-    "en_slug": "",
-    "source_hash": "41e7a3311cf7eb6937b3b40b1c1b1f1f5d0b253e26b64901e6bf9689305102ab",
+    "en_slug": "dreamlike-2",
+    "source_hash": "2bb09815f956a1702635e6ec68e654e64cd0f8c9ff41b458063d61506fb94c0b",
+    "modified_gmt": "2026-12-31T11:14:33",
     "status": "translated",
     "last_error": null,
-    "updated_at": "2026-08-31T15:13:22.445Z",
-    "modified_gmt": "2024-02-02T06:55:03"
+    "updated_at": "2026-12-31T13:57:40.640Z"
   },
   "233": {
     "fr_slug": "songr",
@@ -1532,12 +1532,12 @@
   "281": {
     "fr_slug": "catbird",
     "en_id": 22059,
-    "en_slug": "",
-    "source_hash": "cf52958181bd7acd7fadcf152db29617564f2629c8d9e93eb148aa0940ac0519",
+    "en_slug": "catbird-2",
+    "source_hash": "567259d50b2d98c38054756d935d9959d346817a85f0ee003c76228dd97b14a0",
+    "modified_gmt": "2026-12-31T11:16:18",
     "status": "translated",
     "last_error": null,
-    "updated_at": "2026-08-31T15:22:58.739Z",
-    "modified_gmt": "2024-01-30T06:56:38"
+    "updated_at": "2026-12-31T13:57:52.854Z"
   },
   "282": {
     "fr_slug": "type-type-une-ia-generative-de-texte-avec-outil",
@@ -1782,12 +1782,12 @@
   "313": {
     "fr_slug": "scribble-diffusion",
     "en_id": 22121,
-    "en_slug": "",
-    "source_hash": "57221563de245c87affe872848b4008e7db800553860e245b3da38b2a9862e76",
+    "en_slug": "scribble-diffusion-2",
+    "source_hash": "469fbbf096e5d8e1c45dffb57b6f6de64382b22c11d1e8fd6ecf9bea478c8aaa",
+    "modified_gmt": "2026-12-31T11:12:11",
     "status": "translated",
     "last_error": null,
-    "updated_at": "2026-08-31T15:28:59.210Z",
-    "modified_gmt": "2024-01-29T07:43:36"
+    "updated_at": "2026-12-31T13:58:04.595Z"
   },
   "315": {
     "fr_slug": "youchat",
@@ -13889,12 +13889,12 @@
   "24275": {
     "fr_slug": "muse",
     "en_id": 24316,
-    "en_slug": "",
-    "source_hash": "d92749c00789b3ccd3fea72da41be0379b011c1cbab28d4a3d2352f7989c30c2",
-    "modified_gmt": "2026-12-08T22:30:25",
+    "en_slug": "muse-2",
+    "source_hash": "c0d75cf4f70649dda8dd1651432d39eacf82df5ab2fda6f7405c1ecb0df977c6",
+    "modified_gmt": "2026-12-31T12:39:11",
     "status": "translated",
     "last_error": null,
-    "updated_at": "2026-12-09T20:01:56.261Z"
+    "updated_at": "2026-12-31T13:57:28.413Z"
   },
   "24318": {
     "fr_slug": "ideogram-4-6",
@@ -13909,12 +13909,12 @@
   "24329": {
     "fr_slug": "nano-banana-3",
     "en_id": 24345,
-    "en_slug": "",
-    "source_hash": "b5e0edb1c11f94adce009fc7c1ad07b981266adf8ff8e2b79b6b555c9a97ed2f",
-    "modified_gmt": "2026-12-10T22:46:53",
+    "en_slug": "nano-banana-3-2",
+    "source_hash": "e826764df98a788e574d010d003f76d7882945b15355842eee21f8a83340cdf1",
+    "modified_gmt": "2026-12-31T12:39:49",
     "status": "translated",
     "last_error": null,
-    "updated_at": "2026-12-11T22:56:01.151Z"
+    "updated_at": "2026-12-31T13:57:17.010Z"
   },
   "24347": {
     "fr_slug": "bandes-dessinees-de-gemini-notebook",
@@ -14105,5 +14105,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-30T13:44:05.262Z"
+  },
+  "24697": {
+    "fr_slug": "tinyasr",
+    "en_id": 24757,
+    "en_slug": "",
+    "source_hash": "79d1597dfbd6bcaf9e0862e0299cc52a65ff703cf3ce0757b92e69416f2106f2",
+    "modified_gmt": "2026-12-31T12:40:33",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2026-12-31T13:57:04.217Z"
   }
 }
