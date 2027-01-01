@@ -14115,5 +14115,15 @@
     "status": "translated",
     "last_error": null,
     "updated_at": "2026-12-31T13:57:04.217Z"
+  },
+  "24717": {
+    "fr_slug": "tellcad",
+    "en_id": 24764,
+    "en_slug": "",
+    "source_hash": "98dffded8da319d519431a6a8488637e8ccda377ad4f5d12c1a8be944b80ded1",
+    "modified_gmt": "2026-12-30T20:44:05",
+    "status": "translated",
+    "last_error": null,
+    "updated_at": "2027-01-01T14:34:57.290Z"
   }
 }
